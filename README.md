@@ -21,6 +21,8 @@
 
 **Daily mode**, for slower PCs and laptops: fewer Windows visual effects, and background apps give way to the one you are using.
 
+**Works with other Empukjusi Lab apps:** they can show whether Althom is on and switch game mode with one click. This stays on your PC and never goes online. You can do the same from a shortcut with `althom.exe --nyala` (game mode on) and `althom.exe --mati` (off).
+
 You choose which parts Althom may change. Original values are saved first and restored when you turn a mode off or close the app. The one exception is mouse lighting, because the old colour cannot be read.
 
 ![Choosing which parts join game mode](img/game-mode.png)
@@ -46,7 +48,7 @@ Althom can start with Windows. It opens minimised in the taskbar and resumes you
 - **Not supported yet:** keyboard RGB, AMD and Intel GPU settings, and more than one monitor.
 - **Privacy:** no account, no ads, no tracking. Althom only goes online when you press **Check for updates**, which contacts GitHub. Key presses are only read for SOCD, remapping and the trainer, and are never recorded.
 
-This is an early version (0.5), tested on one PC so far. If something goes wrong, please [open an issue](https://github.com/rusydanpro/althom/issues).
+This is an early version (0.6), tested on one PC so far. If something goes wrong, please [open an issue](https://github.com/rusydanpro/althom/issues).
 
 ## Bahasa Indonesia
 
@@ -60,6 +62,8 @@ Althom mengatur keyboard, mouse, layar, GPU, CPU, dan RAM untuk bermain game, da
 - **Cari sensitivitas:** uji bidik satu menit memberi skor kecocokan dan menyarankan angka, lalu memindahkannya ke game lain.
 - **Warna pilihan:** satu warna, misalnya garis musuh, dibuat lebih terang atau menonjol. Warnanya bisa diambil dari layar, disimpan, dan disalin. Dengan **Hanya kode ini**, warna lain tidak berubah sama sekali; ini untuk desktop dan game offline, dan mati sendiri selama game kompetitif berjalan.
 - **Latih gerak:** mengukur seberapa tajam kamu pindah dari A ke D atau W ke S, tanpa mengubah tombol.
+
+**Terhubung dengan aplikasi Empukjusi Lab lain:** aplikasi lain bisa menampilkan status Althom dan menyalakan Mode game dengan sekali klik. Semuanya di PC-mu, tanpa internet. Dari pintasan juga bisa: `althom.exe --nyala` untuk menyalakan dan `althom.exe --mati` untuk mematikan.
 
 **SOCD tidak bekerja?** Buka halaman Keyboard: di sana tertulis apakah SOCD aktif, dan kamu bisa mencobanya. Langkah berikutnya ada di **Panduan** di Setelan.
 
