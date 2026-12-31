@@ -11,11 +11,13 @@
 
 - **Keyboard:** SOCD for WASD or any pair of keys, key remapping, faster key repeat. Works with any keyboard.
 - **Mouse:** 1:1 movement without acceleration on any mouse. DPI, polling rate and light colour on wired Logitech mice.
-- **Display:** refresh rate, shadow brightness, contrast and colour vibrance. You can also bring out one colour, such as an enemy outline: pick it from the screen, pin it for later, or copy its code. Similar colours change a little too.
+- **Display:** refresh rate, shadow brightness, contrast and colour vibrance. You can also bring out one colour, such as an enemy outline: pick it from the screen, pin it for later, or copy its code. **Only this code** changes nothing but the exact colour you chose, on the desktop and in offline games.
 - **GPU:** low latency, maximum performance and an FPS limit on NVIDIA cards.
 - **CPU and RAM:** high performance power, priority for the game you pick, and a list of the apps using the most RAM.
 - **Sensitivity finder:** a one-minute aim test scores how well your sensitivity suits you, suggests a number and converts it for VALORANT, CS2, Apex Legends, Overwatch 2, Call of Duty and Fortnite. Althom reads your VALORANT sensitivity but never writes game files.
 - **Movement trainer:** measures how cleanly you switch from A to D or W to S. It never changes a key.
+
+**Safe game mode** is a separate, optional button. While VALORANT, CS2, Apex Legends or another competitive game is running, it releases SOCD, key remapping and the chosen colour, then brings them back once the game closes. It lowers the risk to your account, but does not guarantee anything.
 
 **Daily mode**, for slower PCs and laptops: fewer Windows visual effects, and background apps give way to the one you are using.
 
@@ -40,11 +42,11 @@ Althom can start with Windows. It opens minimised in the taskbar and resumes you
 
 - **Online games:** Counter-Strike 2 kicks players who use SOCD, so Althom pauses SOCD while CS2 is in front. VALORANT has no clear official position on software SOCD, so using it there is at your own risk. Check the rules of any other online game before using SOCD or key remapping. Althom has not been tested with anti-cheat software yet.
 - **A 60 Hz display stays a 60 Hz display.** Althom can reduce input delay, but it cannot create frames the panel is unable to show.
-- **Highlighting a colour** applies to every display. Black, grey and white stay the same, but other colours can shift as well. In games, use Windowed Fullscreen, because regular Fullscreen may ignore it.
+- **Highlighting a colour** applies to every display. Black, grey and white stay the same, but other colours can shift as well. With **Only this code** no other colour changes, but it covers the main display only, needs Windows 10 version 2004 or newer, uses some GPU, and always turns itself off while a competitive game is running. In games, use Windowed Fullscreen, because regular Fullscreen may ignore it.
 - **Not supported yet:** keyboard RGB, AMD and Intel GPU settings, and more than one monitor.
 - **Privacy:** no account, no ads, no tracking. Althom only goes online when you press **Check for updates**, which contacts GitHub. Key presses are only read for SOCD, remapping and the trainer, and are never recorded.
 
-This is an early version (0.4), tested on one PC so far. If something goes wrong, please [open an issue](https://github.com/rusydanpro/althom/issues).
+This is an early version (0.5), tested on one PC so far. If something goes wrong, please [open an issue](https://github.com/rusydanpro/althom/issues).
 
 ## Bahasa Indonesia
 
@@ -53,9 +55,10 @@ Althom mengatur keyboard, mouse, layar, GPU, CPU, dan RAM untuk bermain game, da
 **Cara pasang:** unduh `Althom-Setup` dari [rilis terbaru](https://github.com/rusydanpro/althom/releases/latest), lalu buka. Tidak perlu hak administrator. Pemasang ini belum ditandatangani, jadi Windows bisa menampilkan "Windows protected your PC". Pilih **More info**, lalu **Run anyway**.
 
 - **Mode game:** untuk semuanya atau hanya bagian yang kamu pilih, misalnya mouse saja. Isinya SOCD dan tukar tombol untuk keyboard apa pun, gerakan mouse 1:1, warna dan refresh rate layar, latensi rendah di GPU NVIDIA, dan prioritas untuk game pilihanmu.
+- **Mode game aman:** tombol terpisah yang boleh dipakai atau tidak. Selama VALORANT, CS2, Apex, atau game kompetitif lain berjalan, SOCD, tukar tombol, dan warna pilihan dilepas, lalu kembali setelah gamenya ditutup. Mengurangi risiko, bukan jaminan.
 - **Mode harian:** efek visual Windows diringankan, dan aplikasi di latar mengalah pada yang sedang dipakai.
 - **Cari sensitivitas:** uji bidik satu menit memberi skor kecocokan dan menyarankan angka, lalu memindahkannya ke game lain.
-- **Warna pilihan:** satu warna, misalnya garis musuh, dibuat lebih terang atau menonjol. Warnanya bisa diambil dari layar, disimpan, dan disalin. Warna lain bisa ikut sedikit bergeser.
+- **Warna pilihan:** satu warna, misalnya garis musuh, dibuat lebih terang atau menonjol. Warnanya bisa diambil dari layar, disimpan, dan disalin. Dengan **Hanya kode ini**, warna lain tidak berubah sama sekali; ini untuk desktop dan game offline, dan mati sendiri selama game kompetitif berjalan.
 - **Latih gerak:** mengukur seberapa tajam kamu pindah dari A ke D atau W ke S, tanpa mengubah tombol.
 
 **SOCD tidak bekerja?** Buka halaman Keyboard: di sana tertulis apakah SOCD aktif, dan kamu bisa mencobanya. Langkah berikutnya ada di **Panduan** di Setelan.
