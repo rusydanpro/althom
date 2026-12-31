@@ -30,6 +30,8 @@ You choose which parts Althom may change. Original values are saved first and re
 1. Download `Althom-Setup` from the [latest release](https://github.com/rusydanpro/althom/releases/latest) and open it. It does not need administrator rights.
 2. The installer is not code-signed yet, so Windows may show "Windows protected your PC". Choose **More info**, then **Run anyway**. You can compare the file with the SHA-256 on the release page first.
 
+**SOCD not working?** Open the Keyboard page: it says whether SOCD is on and lets you try it. Settings has a **Guide** with the next steps.
+
 To update, open Settings and press **Check for updates**. Versions before 0.3.0 do not have this button, so download the installer once more. Your settings are kept.
 
 Althom can start with Windows. It opens minimised in the taskbar and resumes your last mode. Turn this on or off in Settings, where you can also switch between English and Indonesian.
@@ -42,7 +44,7 @@ Althom can start with Windows. It opens minimised in the taskbar and resumes you
 - **Not supported yet:** keyboard RGB, AMD and Intel GPU settings, and more than one monitor.
 - **Privacy:** no account, no ads, no tracking. Althom only goes online when you press **Check for updates**, which contacts GitHub. Key presses are only read for SOCD, remapping and the trainer, and are never recorded.
 
-This is an early version (0.3), tested on one PC so far. If something goes wrong, please [open an issue](https://github.com/rusydanpro/althom/issues).
+This is an early version (0.4), tested on one PC so far. If something goes wrong, please [open an issue](https://github.com/rusydanpro/althom/issues).
 
 ## Bahasa Indonesia
 
@@ -55,6 +57,8 @@ Althom mengatur keyboard, mouse, layar, GPU, CPU, dan RAM untuk bermain game, da
 - **Cari sensitivitas:** uji bidik satu menit memberi skor kecocokan dan menyarankan angka, lalu memindahkannya ke game lain.
 - **Warna pilihan:** satu warna, misalnya garis musuh, dibuat lebih terang atau menonjol. Warnanya bisa diambil dari layar, disimpan, dan disalin. Warna lain bisa ikut sedikit bergeser.
 - **Latih gerak:** mengukur seberapa tajam kamu pindah dari A ke D atau W ke S, tanpa mengubah tombol.
+
+**SOCD tidak bekerja?** Buka halaman Keyboard: di sana tertulis apakah SOCD aktif, dan kamu bisa mencobanya. Langkah berikutnya ada di **Panduan** di Setelan.
 
 **Cara memperbarui:** buka Setelan, lalu tekan **Cek pembaruan**. Versi sebelum 0.3.0 belum punya tombol ini, jadi unduh pemasangnya sekali lagi. Setelanmu tetap tersimpan. Althom hanya terhubung ke internet saat tombol itu ditekan.
 
