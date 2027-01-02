@@ -14,6 +14,7 @@
 - **Display:** refresh rate, shadow brightness, contrast and colour vibrance. You can also bring out one colour, such as an enemy outline: pick it from the screen, pin it for later, or copy its code. **Only this code** changes nothing but the exact colour you chose, on the desktop and in offline games.
 - **GPU:** low latency, maximum performance and an FPS limit on NVIDIA cards.
 - **CPU and RAM:** high performance power, priority for the game you pick, and a list of the apps using the most RAM.
+- **Network:** holds back Wi-Fi scans that can make ping jump, turns off Wi-Fi power saving, and checks whether lag comes from your Wi-Fi, your router or the internet. It cannot make your internet plan faster, and the Wi-Fi options have not been tested on a live Wi-Fi connection yet.
 - **Sensitivity finder:** a one-minute aim test scores how well your sensitivity suits you, suggests a number and converts it for VALORANT, CS2, Apex Legends, Overwatch 2, Call of Duty and Fortnite. Althom reads your VALORANT sensitivity but never writes game files.
 - **Movement trainer:** measures how cleanly you switch from A to D or W to S. It never changes a key.
 
@@ -46,9 +47,9 @@ Althom can start with Windows. It opens minimised in the taskbar and resumes you
 - **A 60 Hz display stays a 60 Hz display.** Althom can reduce input delay, but it cannot create frames the panel is unable to show.
 - **Highlighting a colour** applies to every display. Black, grey and white stay the same, but other colours can shift as well. With **Only this code** no other colour changes, but it covers the main display only, needs Windows 10 version 2004 or newer, uses some GPU, and always turns itself off while a competitive game is running. In games, use Windowed Fullscreen, because regular Fullscreen may ignore it.
 - **Not supported yet:** keyboard RGB, AMD and Intel GPU settings, and more than one monitor.
-- **Privacy:** no account, no ads, no tracking. Althom only goes online when you press **Check for updates**, which contacts GitHub. Key presses are only read for SOCD, remapping and the trainer, and are never recorded.
+- **Privacy:** no account, no ads, no tracking. Althom only goes online when you press **Check for updates**, which contacts GitHub, or **Check connection**, which pings your router and Cloudflare (1.1.1.1). It never reads your Wi-Fi name or location. Key presses are only read for SOCD, remapping and the trainer, and are never recorded.
 
-This is an early version (0.6), tested on one PC so far. If something goes wrong, please [open an issue](https://github.com/rusydanpro/althom/issues).
+This is an early version (0.7), tested on one PC so far. If something goes wrong, please [open an issue](https://github.com/rusydanpro/althom/issues).
 
 ## Bahasa Indonesia
 
@@ -57,6 +58,7 @@ Althom mengatur keyboard, mouse, layar, GPU, CPU, dan RAM untuk bermain game, da
 **Cara pasang:** unduh `Althom-Setup` dari [rilis terbaru](https://github.com/rusydanpro/althom/releases/latest), lalu buka. Tidak perlu hak administrator. Pemasang ini belum ditandatangani, jadi Windows bisa menampilkan "Windows protected your PC". Pilih **More info**, lalu **Run anyway**.
 
 - **Mode game:** untuk semuanya atau hanya bagian yang kamu pilih, misalnya mouse saja. Isinya SOCD dan tukar tombol untuk keyboard apa pun, gerakan mouse 1:1, warna dan refresh rate layar, latensi rendah di GPU NVIDIA, dan prioritas untuk game pilihanmu.
+- **Koneksi:** menunda pencarian Wi-Fi yang bisa membuat ping melonjak, mematikan hemat daya Wi-Fi, dan mengecek apakah lag berasal dari Wi-Fi, router, atau internet. Kecepatan paket internetmu tidak bertambah, dan bagian Wi-Fi belum diuji pada Wi-Fi yang tersambung.
 - **Mode game aman:** tombol terpisah yang boleh dipakai atau tidak. Selama VALORANT, CS2, Apex, atau game kompetitif lain berjalan, SOCD, tukar tombol, dan warna pilihan dilepas, lalu kembali setelah gamenya ditutup. Mengurangi risiko, bukan jaminan.
 - **Mode harian:** efek visual Windows diringankan, dan aplikasi di latar mengalah pada yang sedang dipakai.
 - **Cari sensitivitas:** uji bidik satu menit memberi skor kecocokan dan menyarankan angka, lalu memindahkannya ke game lain.
@@ -67,7 +69,7 @@ Althom mengatur keyboard, mouse, layar, GPU, CPU, dan RAM untuk bermain game, da
 
 **SOCD tidak bekerja?** Buka halaman Keyboard: di sana tertulis apakah SOCD aktif, dan kamu bisa mencobanya. Langkah berikutnya ada di **Panduan** di Setelan.
 
-**Cara memperbarui:** buka Setelan, lalu tekan **Cek pembaruan**. Versi sebelum 0.3.0 belum punya tombol ini, jadi unduh pemasangnya sekali lagi. Setelanmu tetap tersimpan. Althom hanya terhubung ke internet saat tombol itu ditekan.
+**Cara memperbarui:** buka Setelan, lalu tekan **Cek pembaruan**. Versi sebelum 0.3.0 belum punya tombol ini, jadi unduh pemasangnya sekali lagi. Setelanmu tetap tersimpan. Althom hanya terhubung ke internet saat tombol itu atau **Cek koneksi** ditekan. Cek koneksi mengirim ping ke router dan Cloudflare (1.1.1.1).
 
 Setelan asli disimpan sebelum diubah, lalu dikembalikan saat mode dimatikan atau Althom ditutup, kecuali warna lampu mouse. Althom bisa jalan sendiri saat PC menyala; nyalakan atau matikan di Setelan.
 
